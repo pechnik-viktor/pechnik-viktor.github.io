@@ -84,3 +84,24 @@ h1{font-size:29px}h2{font-size:25px}.lead{font-size:18px}
 .bar{display:flex;gap:10px;position:fixed;left:0;right:0;bottom:0;padding:10px 12px;background:#fbf7f1;border-top:1px solid #e8ded1;z-index:6}
 .bar .btn{flex:1;min-height:54px}.bar .btn span{font-size:17px}
 }
+
+.cookie-consent{position:fixed;left:50%;bottom:16px;transform:translateX(-50%);z-index:20;display:flex;align-items:center;gap:20px;width:min(900px,calc(100% - 32px));padding:18px 20px;background:#fff;border:1px solid #cdbca9;border-radius:14px;box-shadow:0 12px 36px rgba(47,42,38,.24);color:#2f2a26}
+.cookie-consent[hidden]{display:none}
+.cookie-consent-copy{flex:1;min-width:0}
+.cookie-consent p{margin:0;font-size:15px;line-height:1.45}
+.cookie-consent a{font-weight:700}
+.cookie-consent-actions{display:flex;gap:10px;flex:none}
+.cookie-button{min-height:46px;padding:10px 18px;border:2px solid #963d22;border-radius:10px;font:700 15px/1.2 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;cursor:pointer}
+.cookie-button-accept{background:#b4481f;color:#fff}
+.cookie-button-refuse{background:#fff;color:#71321f}
+.cookie-button:focus-visible{outline:3px solid #1b62a5;outline-offset:3px}
+.policy h1{text-align:left}
+.policy h2{text-align:left;margin-top:34px;margin-bottom:12px}
+.policy p,.policy li{line-height:1.7}
+.policy li{margin:.4em 0}
+@media(max-width:700px){
+.cookie-consent{left:10px;right:10px;bottom:90px;transform:none;width:auto;flex-direction:column;align-items:stretch;gap:12px;padding:16px;border-radius:12px}
+.cookie-consent p{font-size:14px}
+.cookie-consent-actions{display:grid;grid-template-columns:1fr 1fr}
+.cookie-button{padding:10px 8px}
+}
