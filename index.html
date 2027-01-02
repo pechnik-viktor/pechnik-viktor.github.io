@@ -25,7 +25,7 @@
 <body>
 <header class="top"><div class="wrap">
 <a class="brand" href="#top">Печник Виктор Сушко</a>
-<nav aria-label="Разделы"><a href="#uslugi">Что ремонтирую</a><a href="#ceny">Цены</a><a href="#raboty">Работы</a><a href="#voprosy">Вопросы</a><a href="#kontakty">Контакты</a></nav>
+<nav aria-label="Разделы"><a href="#uslugi">Что ремонтирую</a><a href="#ceny">Цены</a><a href="#raboty">Работы</a><a href="#voprosy">Вопросы</a><a href="#video">Видео</a><a href="#kontakty">Контакты</a></nav>
 <a class="topphone" href="tel:+375293646925">+375 29 364-69-25</a>
 </div></header>
 <main id="top">
@@ -59,6 +59,16 @@
 <div class="btns center"><a class="btn call" href="tel:+375293646925"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg><span>Позвонить<b>+375 29 364-69-25</b></span></a><a class="btn viber" href="viber://chat?number=%2B375293646925">Написать в Viber</a></div>
 </div></section>
 
+<section id="video" class="tint"><div class="wrap">
+<h2>Видео с работ</h2>
+<p class="sub">Короткие ролики с реальных ремонтов. Все видео - на канале <a href="https://www.youtube.com/@oldpech" target="_blank" rel="noopener">Печник Виктор Сушко</a>.</p>
+<div class="clips">
+<figure class="clip"><button class="clip-play" type="button" data-yt="NVX1GYvJWkc" aria-label="Смотреть видео: Дымоход на чердаке: проверяем, далеко ли труба от дерева"><img src="https://i.ytimg.com/vi/NVX1GYvJWkc/frame0.jpg" width="270" height="480" alt="Дымоход на чердаке: проверяем, далеко ли труба от дерева" loading="lazy"><span class="clip-icon" aria-hidden="true"></span></button><figcaption>Дымоход на чердаке: проверяем, далеко ли труба от дерева</figcaption></figure>
+<figure class="clip"><button class="clip-play" type="button" data-yt="fTYFIm6vDuA" aria-label="Смотреть видео: Развалилась топка печи: меняем колосник и восстанавливаем кладку"><img src="https://i.ytimg.com/vi/fTYFIm6vDuA/frame0.jpg" width="270" height="480" alt="Развалилась топка печи: меняем колосник и восстанавливаем кладку" loading="lazy"><span class="clip-icon" aria-hidden="true"></span></button><figcaption>Развалилась топка печи: меняем колосник и восстанавливаем кладку</figcaption></figure>
+<figure class="clip"><button class="clip-play" type="button" data-yt="FP6EfQmhFhM" aria-label="Смотреть видео: Логойск: ремонт топки — меняем разбитые кирпичи и колосник"><img src="https://i.ytimg.com/vi/FP6EfQmhFhM/frame0.jpg" width="270" height="480" alt="Логойск: ремонт топки — меняем разбитые кирпичи и колосник" loading="lazy"><span class="clip-icon" aria-hidden="true"></span></button><figcaption>Логойск: ремонт топки — меняем разбитые кирпичи и колосник</figcaption></figure>
+</div>
+<p class="note">Больше роликов: <a href="https://www.youtube.com/@oldpech" target="_blank" rel="noopener">youtube.com/@oldpech</a></p>
+</div></section>
 <section><div class="wrap">
 <h2>Как проходит ремонт</h2>
 <ol class="steps"><li><h3>Вы звоните</h3><p>Или пишете в Viber, и мы договариваемся об осмотре.</p></li><li><h3>Осмотр и расчёт</h3><p>Бесплатно осматриваю печь и в тот же день называю смету.</p></li><li><h3>Ремонт</h3><p>Приезжаю в согласованный день и делаю всю работу сам.</p></li><li><h3>Приёмка</h3><p>Вы принимаете работу, и мы рассчитываемся.</p></li></ol>
@@ -89,5 +99,24 @@
 <div class="cookie-consent-copy"><p id="cookie-consent-label">Использовать Яндекс.Метрику для статистики посещений? Она включится только после согласия. <a href="cookie-policy.html">Подробнее о cookie</a>.</p></div>
 <div class="cookie-consent-actions"><button class="cookie-button cookie-button-accept" type="button" id="cookie-accept">Принять</button><button class="cookie-button cookie-button-refuse" type="button" id="cookie-refuse">Отклонить</button></div>
 </aside>
+<script>
+(function(){
+  var buttons = document.querySelectorAll('.clip-play');
+  for (var i = 0; i < buttons.length; i++) {
+    buttons[i].addEventListener('click', function(){
+      var btn = this;
+      var id = btn.getAttribute('data-yt');
+      var img = btn.querySelector('img');
+      var f = document.createElement('iframe');
+      f.src = 'https://www.youtube-nocookie.com/embed/' + id + '?autoplay=1&rel=0&playsinline=1';
+      f.title = img ? img.getAttribute('alt') : 'Видео';
+      f.setAttribute('allow', 'accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture');
+      f.setAttribute('allowfullscreen', '');
+      f.loading = 'lazy';
+      btn.parentNode.replaceChild(f, btn);
+    });
+  }
+})();
+</script>
 </body>
 </html>
